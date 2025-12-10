@@ -1,0 +1,90 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./public/css/main/main.css">
+  <link rel="icon" href="~/public/img/link/housecafe.png" type="image/x-icon">
+  <title>House Coffee</title>
+</head>
+<body>
+
+
+<div class="blur_index"></div>
+<main class="index_wraper">
+
+  <div class="hc_welcome">
+  
+    <div class="welcome z-20">
+      <div class="welcome_logo">
+        <img class="w-[90%] h-[80%] object-scale-down z-20 rounded-b-2xl bg-[#e5e5e5b2] px-2"
+             src="./public/img/logo/Coffee House (1).png" alt="logo">
+      </div>
+    </div>
+
+
+    <div class="welcomeTxt z-10">
+      <div class="w-[95%] h-[100px] flex justify-center items-center flex-wrap">
+        <div class="w-full h-[40%] flex justify-center items-center gap-2.5">
+          <h1 class="text-white text-5xl font-[productPersian] font-semibold">خانه قهوه</h1>
+          <p class="text-white text-3xl font-[productPersian] font-semibold">به</p>
+        </div>
+        <div class="w-full h-[40%] flex justify-center items-center">
+          <p class="text-white text-3xl font-[productPersian]">...خوش آمدید</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full h-[220px] flex flex-wrap justify-between items-center mt-[60px] z-20 pt-[20px]">
+      <div class="w-full h-[20px] flex justify-center items-center">
+        <p class="text-white font-light text-[14px] font-[productPersian] animate-bounce">
+          :) اینجا خونه خودتونه
+        </p>
+      </div>
+      <img class="w-full h-[110px] object-scale-down" src="./public/img/index/coffee_cup_tea.png" alt="">
+    </div>
+  </div>
+
+  <div class="w-full h-[170px] flex justify-center items-center gap-[30px]">
+
+    <!-- Snack Menu -->
+    <a class="menu_btn" href="@Url.Action("Snack", "Home")">
+      <div class="w-full h-[40px] flex justify-center items-center gap-2 z-10">
+        <p class="text-white text-2xl font-light font-[productPersian]">میان وعده</p>
+        <p class="persianTxt_btn">منو</p>
+      </div>
+      <p class="englishTxt_btn z-10">snack menu</p>
+      <div class="btn_icons z-10">
+        <img class="w-[35%] h-[50%] object-scale-down" src="./public/img/index/icons/icons8_logout.svg" alt="">
+        <img class="w-[45%] h-full object-scale-down" src="./public/img/index/icons/icons8_taco.svg" alt="">
+      </div>
+    </a>
+
+    <!-- Cafe Menu -->
+    <a class="menu_btn" href="@Url.Action("Cafe", "Home")">
+      <div class="w-full h-[40px] flex justify-center items-center gap-2 z-10">
+        <p class="text-white text-2xl font-light font-[productPersian]">کــافــه</p>
+        <p class="persianTxt_btn">منو</p>
+      </div>
+      <p class="englishTxt_btn z-10">cafe menu</p>
+      <div class="btn_icons z-10">
+        <img class="w-[35%] h-[50%] object-scale-down" src="./public/img/index/icons/icons8_logout.svg" alt="">
+        <img class="w-[45%] h-full object-scale-down" src="./public/img/index/icons/icons8_espresso_cup_1.svg" alt="">
+      </div>
+    </a>
+
+  </div>
+</main>
+
+<!-- SignalR -->
+<script>
+  const params = new URLSearchParams(location.search);
+  const table = params.get('table');
+  if (table) {
+    localStorage.setItem('tableId', table);
+  }
+</script>
+<!-- end SignalR-->
+</body>
+</html>

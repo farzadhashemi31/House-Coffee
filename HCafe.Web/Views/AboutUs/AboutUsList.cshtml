@@ -1,0 +1,52 @@
+@model List<Hcafe.Service.Dtos.AboutUsDto.AboutUsDto>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-[#F5F5F5]">
+
+<div class="w-full h-[50px] flex justify-center items-center">
+    <h1 class="text-3xl font-bold">عکس های درباره ما</h1>
+</div>
+
+<main class="admin_main">
+    <table class="admin_table">
+        <thead class="bg-[#6A9C89]">
+        <tr>
+            <td class="category_title">عکس</td>
+
+            <td class="category_title">عملیات</td>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td class="border-[1px] text-center w-1/2 font-bold text-3xl">
+                    <img id="preview" src="@x.ImagePath" alt="product images" class="w-full h-[120px] object-cover">
+                </td>
+
+                <td class="border-[1px] w-1/2 text-center py-3">
+
+                    <form  action="/AboutUs/DeleteAboutUs" method="post" onsubmit="return confirm(`مطمئنی میخایی این  عکس رو پاک کنی؟!`)">
+                        <input type="hidden" name="id" value="@x.Id">
+                        @Html.AntiForgeryToken()
+                        <button class="delete_btn">حذف</button>
+                    </form>
+                    
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</main>
+<form action="@Url.Action("AddAboutUs" , "AboutUs")" method="get" class="w-full flex items-center justify-center my-6">
+    <button class=" add_btn">افزودن</button>
+</form>
+
+</body>
+</html> 

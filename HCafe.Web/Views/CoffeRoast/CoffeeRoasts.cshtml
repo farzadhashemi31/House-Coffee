@@ -1,0 +1,60 @@
+@model List<Hcafe.Service.Dtos.CoffeeRoastDtos.CoffeeRoastDto>
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Roast</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-[#F5F5F5]">
+
+<div class="w-full h-[50px] flex justify-center items-center">
+    <h1 class="text-3xl font-bold">قهوه های روز</h1>
+</div>
+
+<main class="admin_main">
+    <table class="admin_table">
+        <thead class="bg-[#6A9C89]">
+        <tr>
+            <td class="category_title">عکس</td>
+
+            <td class="category_title">عملیات</td>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td class="border-[1px] text-center w-1/2 font-bold text-3xl">
+                    <img id="preview" src="@x.ImagePath" alt="product images" class="w-full h-[120px] object-cover">
+                </td>
+
+                <td class="border-[1px] w-1/2 text-center py-3">
+                    <form asp-controller="CoffeRoast" action="DeleteCoffeeRoast" method="post" onsubmit="return confirm(`مطمئنی میخایی این لاین قهوه رو پاک کنی؟!`)">
+                        <input type="hidden" name="id" value="@x.Id">
+                        <input type="hidden" name="productId" value="@ViewBag.ProductId" />
+                        @Html.AntiForgeryToken()
+                        <button class="delete_btn">حذف</button>
+                    </form>
+
+                    <form action="@Url.Action("UpdateCoffeeRoast" , "CoffeRoast")" method="get">
+                        <input type="hidden" name="id" value="@x.Id">
+                        <input type="hidden" name="ProductId" value="@ViewBag.ProductId" />
+                        <button class="edit_btn">ویرایش</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</main>
+<form action="@Url.Action("AddCoffeeRoast", "CoffeRoast")" method="get" class="w-full flex items-center justify-center my-6">
+    <input type="hidden" name="ProductId" value="@ViewBag.ProductId" />
+
+    <button class=" add_btn">افزودن</button>
+</form>
+
+</body>
+</html> 

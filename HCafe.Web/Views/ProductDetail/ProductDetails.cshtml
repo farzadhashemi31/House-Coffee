@@ -1,0 +1,96 @@
+@model List<Hcafe.Service.Dtos.ProductDetailDtos.ProductDetailDto>
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زیرمحصول‌ها</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-[#F5F5F5]">
+
+@if (TempData["Success"] != null)
+{
+    <div class="bg-green-600 text-white p-4 rounded mb-6 text-center font-bold">
+        @TempData["Success"]
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="bg-red-600 text-white p-4 rounded mb-6 text-center font-bold">
+        @TempData["Error"]
+    </div>
+}
+<div class="w-full h-[50px] flex justify-center items-center">
+    <h1 class="text-3xl font-bold">زیر محصولات</h1>
+</div>
+
+<main class="admin_main">
+    <table class="admin_table">
+        <thead class="bg-[#6A9C89]">
+        <tr>
+            <td class="category_title">نام زیر محصول</td>
+            <td class="category_title">عکس زیر محصول</td>
+            <td class="category_title">عملیات</td>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td class="border-[1px] text-center w-[33.33%] font-bold text-3xl">@x.Name</td>
+                <td  class="border-[1px] w-[33.33%] p-0.5 ">
+                    <img src="@x.ImagePath" alt="تصویر زیر محصول" class="w-full h-[130px] object-cover" />
+                </td>
+                <td class="border-[1px] w-[33.33%] text-center py-2">
+                    <form method="post"
+                          action="@Url.Action("DeleteProductDetail", "ProductDetail")"
+                          onsubmit="return confirm('مطمئنی می‌خوای این زیرمحصول رو حذف کنی؟')">
+
+                        @Html.AntiForgeryToken()
+
+                        <input type="hidden" name="id" value="@x.Id" />
+                        <input type="hidden" name="productId" value="@x.ProductId" /> 
+
+                        <button type="submit" class="delete_btn">حذف</button>
+                    </form>
+
+                    <form action="@Url.Action("UpdateProductDetail", "ProductDetail" )" method="get">
+                        <input type="hidden" name="id" value="@x.Id" />
+                        <button class="edit_btn">ویرایش</button>
+                    </form>
+
+                    <form action="/ProductDetail/AddSale" method="get" class="inline">
+                        <input type="hidden" name="productId" value="@x.Id" />
+                        <button type="submit" class="sale_btn">
+                            تخفیف
+                        </button>
+                    </form>
+                    
+                   @if (x.PercentageOfSale != null)
+                    {
+                        <form action="/ProductDetail/DeleteSale" method="get"
+                              onsubmit="return confirm('مطمئنی می‌خوای تخفیف این زیرمحصول رو حذف کنی؟')"
+                              >
+                            <input type="hidden" name="id" value="@x.Id" />
+                            <input type="hidden" name="productId" value="@x.ProductId" />
+                            <button class="delete_sale_btn"> حذف تخفیف </button>
+                        </form>
+                    }
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</main>
+
+<form action="@Url.Action("AddProductDetail", "ProductDetail")" method="get" class="w-full flex items-center justify-center my-6">
+    <input type="hidden" name="productId" value="@ViewBag.ProductId" />
+    <button type="submit" class="add_btn">افزودن زیرمحصول</button>
+</form>
+
+
+</body>
+</html>

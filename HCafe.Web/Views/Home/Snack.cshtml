@@ -1,0 +1,291 @@
+@using Hcafe.Service.Dtos.AboutUsDto
+@using Hcafe.Service.Dtos.CategoryDtos
+@{
+    var categoryWithProduct = ViewBag.CategoryWithProduct as List<GetAllCategoryWithProductDto>;
+    var categories = ViewBag.Categories as List<CategoryDto>;
+    var aboutUsImages = ViewBag.AboutUs as List<AboutUsDto>;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="~/public/css/main/main.css">
+    <link rel="stylesheet" href="~/public/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="~/public/css/tailwind/setting.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <title>Snack</title>
+</head>
+
+<body>
+<div class="wraper">
+    <div class="pattern"></div>
+    
+    <div class="w-full h-[60px]"></div>
+    
+    <div class="top_header">
+        <div class="logo">
+            <p class="text-xl text-white font-bold pt-3">House Coffee</p>
+        </div>
+
+        <div dir="rtl" class="categories">
+            @foreach (var x in categories )
+            {
+                <div class="category" data-cat="@x.Name" >@x.Name</div>
+                <div class="category_line"></div>
+            }
+        </div>
+    </div>
+  
+    @foreach (var x in categoryWithProduct)
+    {
+
+        <div class="productheader" data-cat="@x.Name"></div>
+
+        <div class="w-full flex justify-center items-center flex-wrap gap-5">
+            @foreach (var q in x.ProductDtos)
+            {
+                <a href="@Url.Action("SnackDetail", "Home", new { id = q.Id })" class="product_segmant" data-cat="@x.Name">
+                    <div class="relative">
+                        <div class="product_bg">
+                            <div class="w-full h-[70px] flex justify-center items-center">
+                                <div class="prodect_price_wraper">
+                                    <p class="font-bold">@q.Price.ToString("N0")T</p>
+                                </div>
+                                <div dir="rtl" class="product_detail_wraper">
+                                    <p class="product_name_Per">@q.PersianName</p>
+                                    <div class="w-[60%] h-[0.5px] bg-black"></div>
+                                    <p class="product_name_En">@q.EnglishName</p>
+                                </div>
+                            </div>
+                        </div>
+                        <img class="product_img" src="@q.ImagePath" alt="product"/>
+                        <img class="product_icon" src="~/public/img/addordericon/Click2.svg" alt="product"/>
+                    </div>
+                </a>
+            }
+        </div>
+
+    }
+  
+    <div class="status_bar">
+
+        <a class="status_btn" id="openOrderModalBtn">
+            <img class="w-7 h-7 object-cover" src="~/public/img/shopping-cart-svgrepo-com (2).svg" alt="">
+            <p class="navtxt">سبد خرید</p>
+        </a>
+
+        <a class="status_btn" id="openPagerModalBtn">
+            <img class="w-7 h-7 object-cover ml-1" src="~/public/img/ring-the-bell-svgrepo-com.svg" alt="">
+            <p class="navtxt">پیجر</p>
+        </a>
+
+        <a class="status_btn" id="openAboutUsModalBtn">
+            <img class="w-6 h-6 object-cover" src="~/public/img/about-svgrepo-com (1).svg" alt="">
+            <p class="navtxt">درباره ما</p>
+        </a>
+
+        <a href="@Url.Action("Cafe" , "Home")" class="status_btn ">
+            <img class="w-7 h-7 object-cover " src="~/public/img/coffee-svgrepo-com (2).svg" alt="">
+            <p class="navtxt">منو کــافــه</p>
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<!-- Order Modal -->
+<div id="orderModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden flex justify-center items-center z-50">
+    <div id="orderBox"
+         class="w-[90vw] h-[90vh] bg-linear-to-tl from-[#001b0d] to-[#21513f]
+            rounded-3xl shadow-xl translate-y-full transition-all duration-500
+            overflow-y-scroll flex justify-center items-start gap-[30px] max-w-[500px] flex-wrap pb-8">
+        
+        <div class="w-full h-[60px] flex justify-start items-center pl-3">
+            <img id="closeOrderModal" class="w-10 h-10 cursor-pointer" src="~/public/img/order/close-circle-svgrepo-com.svg" alt="بستن">
+        </div>
+        
+        
+        <div class="orderSugest">
+            <p class="orderSugestTxt">میتونی سفارشارو اینجا ثبت کنی که یادت نره</p>
+        </div>
+        
+        <div class="totalpriceWraper">
+            <div class="w-[30%] flex justify-center items-center">
+                <p class="text-white font-bold totalPrice">0 T</p>
+            </div>
+            <div class="w-[70%] flex justify-center items-center">
+                <p class="text-white font-bold">جمع کل سفارشات</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- About Us Modal -->
+<div id="aboutUsModal"
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden flex justify-center items-center z-50">
+
+    <div id="aboutUsBox"
+         class="w-[90vw] h-[90vh] bg-linear-to-tl from-[#001b0d] to-[#21513f]
+              rounded-3xl shadow-xl translate-y-full transition-all duration-500
+              overflow-y-scroll flex justify-center items-start gap-[30px] max-w-[500px] flex-wrap pb-8">
+
+        <div class="w-full h-[60px] flex justify-start items-center pl-3">
+            <img id="closeAboutUsModal" class="w-10 h-10 cursor-pointer z-40" src="~/public/img/order/close-circle-svgrepo-com.svg">
+        </div>
+
+        <div class="aboutUs_header">
+            <img src="~/public/img/logo/image.png" class="aboutUs_logo">
+        </div>
+
+        <!-- Swiper -->
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                @foreach (var x in aboutUsImages)
+                {
+                    <div class="swiper-slide"><img src="@x.ImagePath" class="w-full h-full object-cover rounded-2xl"></div>
+                }
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+
+
+        <p dir="rtl" class="w-[90%] h-fit text-center text-white font-sans  ">
+            کافه خانه قهوه از سال 97 میزبان شما عزیزان بوده و دارای نمایندگی شش برند ایتالیایی قهوه از جمله LuCafe و Lamborghini و..  همچنین دارای اولین نمایندگی انحصاری Tom Kins و SanTos در استان میباشد
+        </p>
+      
+        
+        <!-- Address -->
+        <div class="address">
+            <h2 class="addressTxt">آدرس : بلوار اقبال لاهوری رو به روی تالار ماهان</h2>
+            <div id="map" class="location" dir="rtl"></div>
+        </div>
+
+       
+        <div class="instagramWraper" dir="rtl">
+            <p class="instagramTxt">
+                میتونی مارو توی
+                <a href="https://www.instagram.com/house__coffee" class="instaBtn">اینستاگرام</a>
+                دنبال کنی
+                <img class="w-4 h-4 object-cover" src="~/public/img/modal/instagram-color-svgrepo-com.svg">
+            </p>
+        </div>
+
+    </div>
+</div>
+<!-- end about us modal -->
+
+
+<!-- Pager Modal -->
+<div id="pagerModal"
+     class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden flex justify-center items-center z-50">
+
+    <div id="pagerBox"
+         class="w-[90vw] h-[90vh] bg-linear-to-tl from-[#001b0d] to-[#21513f]
+              rounded-3xl shadow-xl translate-y-full transition-all duration-500
+              overflow-y-scroll flex justify-center items-start gap-[30px] max-w-[500px] flex-wrap pb-8">
+
+        <div class="w-full h-[60px] flex justify-start items-center pl-3 ">
+            <img id="closePagerModal" class="w-10 h-10 cursor-pointer" src="~/public/img/order/close-circle-svgrepo-com.svg">
+        </div>
+
+        <div class="pagerWraper">
+
+            <div class="w-full flex justify-center items-center">
+                <h1 class="pagerTxt" dir="rtl">با کلیک کردن روی دکمه زیر میتونی ما رو صدا بزنی</h1>
+            </div>
+
+            <div class="w-full h-[130px] flex justify-center items-center">
+                <img class="w-full h-full object-scale-down" src="~/public/img/waiterIcon/waiter-svgrepo-com.svg">
+            </div>
+
+            <button id="callWaiterBtn" class="pagerBtn animate-pager-breath">
+                Click
+            </button>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- END ALL MODALS -->
+
+
+<!-- Scripts -->
+<script src="~/public/swiper/swiper-bundle.min.js"></script>
+<script>
+    var swiper = new Swiper(".mySwiper", {
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        }
+    });
+</script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="~/public/js/map.js"></script>
+<script src="~/public/js/orderCart.js"></script>
+<script src="~/public/js/ScroolProducts.js"></script>
+<script src="~/public/js/pagerClickAnimate.js"></script>
+<script src="~/public/js/orderPrice.js"></script>
+<script src="~/public/js/location.js"></script>
+<script src="~/public/js/modal.js"></script>
+<script src="~/public/js/pagermodal.js"></script>
+<script src="~/public/js/aboutusmodal.js"></script>
+<script src="~/public/js/statusbar.js"></script>
+<script src="~/public/js/category.js"></script>
+
+<!-- SignalR -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/9.0.6/signalr.min.js"></script>
+<script>
+    let tableId = localStorage.getItem('tableId');
+    if (!tableId) {
+        const params = new URLSearchParams(location.search);
+        tableId = params.get('table');
+        if (tableId) localStorage.setItem('tableId', tableId);
+    }
+
+    if (tableId && document.querySelector('.pagerTxt')) {
+
+    }
+
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/notificationHub")
+        .build();
+
+    connection.start().catch(err => console.error(err));
+
+    document.getElementById('callWaiterBtn')?.addEventListener('click', function () {
+        if (!tableId) return alert("شماره میز مشخص نیست!");
+
+        this.disabled = true;
+        this.textContent = "در حال ارسال...";
+
+        connection.invoke("CallWaiter", parseInt(tableId))
+            .then(() => {
+                this.textContent = "ارسال شد!";
+                setTimeout(() => {
+                    this.textContent = "Click";
+                    this.disabled = false;
+                }, 3000);
+            })
+            .catch(err => {
+                console.error("ارسال نشد:", err);
+                this.textContent = "خطا!";
+                this.disabled = false;
+            });
+    });
+</script>
+<!-- end SignalR-->
+</body>
+</html>

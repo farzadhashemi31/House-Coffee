@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368" height="51" viewBox="0 0 368 51">
+  <defs>
+    <style>
+      .cls-1 {
+        font-size: 41.191px;
+        text-anchor: middle;
+        font-family: "Univia Pro";
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        font-size: 54px;
+      }
+
+      .cls-3 {
+        fill: #254412;
+        font-size: 57.667px;
+      }
+    </style>
+  </defs>
+  <image id="icons8_home_2" width="48" height="51" xlink:href="data:img/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAzCAYAAADRlospAAAEqklEQVRogWJUdRFioBEQZGBgSIeaPZOBgeE91e1hYGAAAAAA//9ioZHjDRgYGNYxMDAoQvlpDAwMQQwMDBeoagsDAwMAAAD//2KitoEMDAxxDAwMx5EcDwIgNkgMJEc9wMDAAAAAAP//oqYH2BgYGKYyMDAsZGBg4MAiDxIDyU2BqqUcMDAwAAAAAP//opYHpBkYGA4yMDBkEaE2G6oWpIcywMDAAAAAAP//ooYH7BkYGM4yMDBYkKAHpBakB6SXfMDAwAAAAAD//6LUA4UMDAx7GRgYxMnQC9ID0gsygzzAwMAAAAAA//8i1wM8DAwMKxgYGPoYGBiYKbAfpBdkBsgskJmkAQYGBgAAAAD//yLHA2oMDAwnGBgYwilwODoAmQUyE2Q28YCBgQEAAAD//yLVA/4MDAynGRgYtKnoeBgAmQkyG2QHcYCBgQEAAAD//yLWA6CobmFgYNjAwMDARwPHwwDIbJAdILsIJ00GBgYAAAAA//8ixgOgtsY2BgaGaqo4kTgAsgtkJ/52DgMDAwAAAP//IuQBYwYGhnMMDAxudHQ8DIDsBNkNcgN2wMDAAAAAAP//wueBRAYGhqMMDAzy9HEvVgCyG+QGkFswAQMDAwAAAP//wuYBUDU/g4GBYR4DAwP7ADoeBkBuALkF5CbUJggDAwMAAAD//0L3ACjN7UNqBg8mAHITyG3CcEcxMDAAAAAA//9C9gCosQXKONaD0PEwAHLbVnhjkYGBAQAAAP//QvZAKwMDg/mAOY14AHIjyK0MDAwMDAAAAAD//4L1yEDt9VsMDAy06uBQG/wB19oMDPcBAAAA//+CxUDqEHI8CIDcmsrAwMAAAAAA//+CecBrYN1DFvBiYGBgAAAAAP//AnmAkUZtG1oDbQYGBkYAAAAA//8CeYB/iCUfGGBhYGDgBwAAAP//okWnnn6AgYEBAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//8a2h5gYGAAAAAA//+itgduQjsdrNA2FjIGiYHkQGqoAxgYGAAAAAD//6K2B0IYGBiOQdvr6AAkBpIDqaEOYGBgAAAAAP//oqYHPjIwMFwhQh1IDUgt5YCBgQEAAAD//xraeYCBgQEAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//xraHmBgYAAAAAD//wJ54DsDA8M/Kpj1ikZqcYF/DAwM3wEAAAD//wJ54Cd0ZpBSsJoEA0hRiwtsYGBg+AkAAAD//2IWVuIEcUAzH2YMDAwKZBq2lIGBoYiBgeEvkeqPMDAwKDEwMOiRad8B8NIdBoZvAAAAAP//Ql+xBTJUhoGBgdi8AWrj32dgYHhKpkNAK1ZAcxPEjs2Cks0TBgaGe2AeAwMDAAAA//8DAAgFUvk9kka8AAAAAElFTkSuQmCC"/>
+  <text id="Coffee_House" data-name="Coffee House" class="cls-1" transform="matrix(0.881, 0, 0, 0.881, 214.045, 47.821)"><tspan x="0">Coffee<tspan class="cls-2"> <tspan class="cls-3">House</tspan></tspan></tspan></text>
+</svg>

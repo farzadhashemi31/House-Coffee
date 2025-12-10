@@ -1,0 +1,38 @@
+@using Hcafe.Service.Dtos.MenuDtos
+@model Hcafe.Service.Dtos.CategoryDtos.CategoryDto
+
+@{
+    var menusName = ViewBag.Menus as List<MenuDto>;
+}
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> ویرایش دسته بندی</title>
+    <link rel="stylesheet" href="~/public/css/main/main.css">
+</head>
+<body class="bg-gray-400 p-6 font-sans">
+
+<div class="w-full mx-auto mt-24">
+    <div class="add_category">
+        <h2 class="title_category">ویرایش دسته بندی جدید</h2>
+        <form asp-controller="Category" asp-action="UpdateCategory"  method="post" class="category_form">
+            <input type="hidden" name="Id" value="@Model.Id" />
+            <select class="border rounded w-full h-[38px] " name="MenuId" id="MenuId">
+                @foreach (var x in menusName)
+                {
+                    <option value="@x.Id">@x.Name</option>
+                }
+            </select>
+            
+            <input type="text" value="@Model.Name" name="Name" id="Name" placeholder="نام دسته بندی" class="border p-2 rounded w-full" required />
+
+
+            <button type="submit" class="addBtn">ثبت ویرایش</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

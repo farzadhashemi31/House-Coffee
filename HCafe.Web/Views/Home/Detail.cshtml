@@ -1,0 +1,296 @@
+@model Hcafe.Service.Dtos.ProductDetailDtos.ProductDetailInProductDto
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="~/public/css/main/main.css">
+    <link rel="stylesheet" href="~/public/swiper/swiper-bundle.min.css" />
+    <title>Product Detail</title>
+</head>
+<body class="product_detail_dody">
+
+<div class="w-full h-[50px] flex justify-start items-center pl-3 pt-3">
+    <a href="@Url.Action("Cafe" , "Home")" class="p-2 rounded-full bg-[rgba(0,0,0,.3)] backdrop-blur-2xl cursor-pointer z-50">
+        <img dir="rtl" class="w-5 h-5" src="~/public/img/backImg/backward-svgrepo-com (1).svg" alt="">
+    </a>
+</div>
+
+
+<div class="product_detail_img">
+    <img id="mainImage" class="w-[250px] h-[250px] rounded-4xl shadow-2xl shadow-black object-cover" src="~/public/img/productimg/pexels-natri-129207.jpg" alt="">
+</div>
+
+<main id="main" class="product_detail_main">
+
+    <section class="product_detail">
+
+        <div class="product_detail_fade"></div>
+
+        <div class="fix"></div>
+
+
+        <!-- swiper -->
+
+        @if (Model.CoffeeRoast != null && Model.CoffeeRoast.Any())
+        {
+            <div class="w-full h-[50px] flex justify-center items-center mt-6">
+                <h1 class="text-2xl font-extrabold font-[productPersian] ">قهوه های روز</h1>
+            </div>
+
+
+            <div class="swiper mySwiper mb-7 ">
+                <div class="swiper-wrapper">
+
+                    @foreach (var x in Model.CoffeeRoast)
+                    {
+                        <div class="swiper-slide px-4 static">
+                            <img class="swiper_image" src="@x.ImagePath" alt="">
+
+                            <div class="swiperTxtWraper">
+                                <p class="swiperTxt">@x.Description</p>
+                            </div>
+
+                        </div>
+                    }
+
+                </div>
+                <div class="swiper-scrollbar"></div>
+            </div>
+        }
+
+
+        <!-- end swiper -->
+
+        @foreach (var x in Model.ProductDetails)
+        {
+            if (x.ProductName == "کلور" || x.ProductName == "سایفون" || x.ProductName == "کمکس" || x.ProductName == "کلد برو" || x.ProductName == "وی 60")
+            {
+
+            <div class="w-full flex justify-center items-center mt-11">
+               <p class="font-[productPersian] text-2xl font-bold">متد های دم اوری</p>
+            </div>
+
+          <div class="method-table">
+
+              <div class="method-wraper">
+               <div class="method-cell ">
+                  <p class="text-center font-bold text-lg"> متد چکه ایی</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-bold text-lg"> متد غوطه وری</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-bold text-lg"> متد ترکیبی</p>
+               </div>
+              </div>
+
+            
+              <div class="method-wraper">
+               <div class="method-cell">
+                  <p class="text-center font-semibold text-sm">کمکس - v60</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-semibold text-sm">فررنچ پرس - کلور</p>
+               </div>
+
+               <div class="method-cell ">
+                  <p class="text-center font-semibold text-sm">ایروپرس</p>
+               </div>
+              </div>
+            
+              <div class="method-wraper">
+              <div class="method-cell">
+                  <p class="text-center font-medium text-sm">100 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">100 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">100 ml</p>
+               </div>
+              </div>
+
+              <div class="method-wraper">
+              <div class="method-cell">
+                  <p class="text-center font-medium text-sm">250 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">250 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">250 ml</p>
+               </div>
+              </div>
+              <div class="method-wraper">
+              <div class="method-cell">
+                  <p class="text-center font-medium text-sm">450 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">450 ml</p>
+               </div>
+
+               <div class="method-cell">
+                  <p class="text-center font-medium text-sm">450 ml</p>
+               </div>
+              </div>
+
+          </div>
+            }
+        }
+
+        @foreach (var x in Model.ProductDetails)
+        {
+            <div class="products_describe">
+
+                <div dir="rtl" class="describe">
+
+                    <p class="product_detailTxt">@x.Name </p>
+
+                    <div class="describe_img">
+
+                        <img class="smallImage" src="@x.ImagePath" alt="Product Detail">
+
+                    </div>
+
+                  @if (x.PercentageOfSale != null)
+                    {
+                        <div class="price_wraper">
+                            <p class="priceProductDetail">@x.PriceAfterSale.Value.ToString("N0") T</p>
+                            <div class="slaeWraper">
+                                <p class="persentSale">
+                                    @x.PercentageOfSale.ToString() %
+                                </p>
+                                <p class="price_afterSale"> @x.Price.ToString("N0") T</p>
+
+                            </div>
+                        </div>
+                    }
+                  else
+                  {
+                      <div  class="price_wraper">
+                          <pre dir="ltr" class="priceProductDetail">@x.Price.ToString("N0") T</pre>
+                      </div>
+                  }
+
+                </div>
+
+
+                <div dir="rtl" class="product_description">
+                    @x.Description
+                </div>
+                <button class="addToList_btn"
+                        onclick="addToCart('@x.Id', '@x.Name', '@x.Price', '@x.ImagePath')">
+                    <span class="btnText">افزودن به لیست سفارش</span>
+                    <span class="hidden checkIcon text-green-600 text-2xl font-bold">✔</span>
+                </button>
+            </div>
+        }
+        
+      
+
+
+        <!-- additive -->
+
+        @if (Model.ArtificialAdditive != null && Model.ArtificialAdditive.Any())
+        {
+            <div class="additive">
+
+                <div class="additive_header">
+                    <h2 class="additive_headerTxt">
+                        افزودنی های شرکتی
+                    </h2>
+                </div>
+
+               @foreach (var x in Model.ArtificialAdditive)
+               {
+                   <div class="additiveTxt">
+
+                       <p class="additive_price">
+                           + @x.Price.ToString("N0") T
+                       </p>
+
+                       <p class="additive_name">
+                           @x.Name
+                       </p>
+
+                   </div>
+               }
+
+                <div class="w-full h-[60px] flex justify-center items-center p-5 mb-4">
+                    <p class="text-sm font-light text-center">در صورت انتخاب هر یک از افزودنی ها مبلغ آن به سفارش شما افزوده میشود</p>
+                </div>
+
+            </div>
+        }
+     
+
+        
+        <!--end additive -->
+
+        <!--  natural additive -->
+        @if (Model.NaturalAdditive != null && Model.NaturalAdditive.Any())
+        {
+            <div class="additive">
+
+                <div class="additive_header">
+                    <h2 class="additive_headerTxt">
+                        افزودنی های طبیعی
+                    </h2>
+                </div>
+
+                @foreach (var x in Model.NaturalAdditive)
+                {
+                    <div class="additiveTxt">
+
+                        <p class="additive_price">
+                            + @x.Price.ToString("N0") T
+                        </p>
+
+                        <p class="additive_name">
+                            @x.Name
+                        </p>
+
+                    </div>
+                }
+
+                <div class="w-full h-[60px] flex justify-center items-center p-5 mb-4">
+                    <p class="text-sm font-light text-center">در صورت انتخاب هر یک از افزودنی ها مبلغ آن به سفارش شما افزوده میشود</p>
+                </div>
+
+            </div>
+        }
+       
+        <!-- end natural additive -->
+
+
+
+    </section>
+</main>
+
+
+<script src="~/public/swiper/swiper-bundle.min.js"></script>
+<script src="~/public/js/orderCart.js"></script>
+<script src="~/public/js/scroolimage.js"></script>
+<script src="~/public/js/addProductDetail.js"></script>
+
+
+<script>
+    var swiper = new Swiper(".mySwiper", {
+        scrollbar: {
+            el: ".swiper-scrollbar",
+            hide: true,
+        },
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+@model Hcafe.Service.Dtos.AboutUsDto.AboutUsDto
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>افزودن عکس درباره ما</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-gray-400 p-6 font-sans">
+
+<div class="w-full mx-auto mt-24">
+    <div class="add_category">
+        <h2 class="text-xl font-bold mb-4">افزودن عکس درباره ما</h2>
+     
+
+        <form action="/AboutUs/AddAboutUs" method="post" enctype="multipart/form-data" class="category_form">
+            @Html.AntiForgeryToken()
+
+            <input type="file"
+                   name="ImageFile"
+                   
+                   class="border p-2 rounded w-full mb-6"
+                   required />
+            
+            <img id="preview"  alt="loading..." class="add_img" />
+            <button type="submit" class="addBtn"> افزودن</button>
+        </form>
+    </div>
+</div>
+
+<script src="~/public/js/showImg.js"></script>
+</body>
+</html>

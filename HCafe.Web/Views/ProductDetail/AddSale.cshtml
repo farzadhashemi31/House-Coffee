@@ -1,0 +1,36 @@
+@model Hcafe.Service.Dtos.ProductDetailDtos.ProductDetailSaleDto
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <title>اعمال تخفیف</title>
+    <link rel="stylesheet" href="~/public/css/main/main.css">
+</head>
+<body class="bg-gray-400 p-6">
+
+<div class="w-full mx-auto mt-24">
+    <div class="add_category">
+        <h2 class="text-2xl font-bold mb-6">اعمال تخفیف</h2>
+
+        <form action="/ProductDetail/AddSale" method="post" class="category_form">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" name="ProductId" value="@Model.ProductId" />
+            <input type="hidden" name="Price"      value="@Model.Price" />
+            
+           
+                <label class="block mt-5">درصد تخفیف</label>
+                <input type="number" name="PercentageSale"
+                       class="border p-2 rounded w-full"
+                       placeholder="مثلاً 20" min="0" max="100" required />
+           
+
+            <button type="submit" class="addBtn w-full py-4">
+                اعمال تخفیف برای محصول 
+            </button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

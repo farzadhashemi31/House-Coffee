@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Btn</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-linear-to-br from-gray-900 to-gray-600 h-dvh ">
+<h1 class="w-full text-center mt-[30px] text-2xl font-extrabold text-white ">
+    به پنل مدیریتی خانه قهوه خوش امدید
+</h1>
+
+<div class="w-full flex justify-center items-center flex-wrap h-[90vh]">
+    <div class="wraper_btn">
+        <a href="@Url.Action("Categories" , "Category")" class="btnbtn">
+            مدیریت دسته بندی ها
+        </a>
+    </div>
+
+    <div class="wraper_btn">
+        <a href="@Url.Action("Products" , "Product")" class="btnbtn">
+            مدیریت محصولات
+        </a>
+    </div>
+
+
+    <div class="wraper_btn">
+        <a href="@Url.Action("TablePager" , "Admin")" class="btnbtn">
+            مدیریت میز ها
+        </a>
+    </div>
+
+    <div class="wraper_btn">
+        <a href="@Url.Action("AboutUsList" , "AboutUs")" class="btnbtn">
+            مدیریت درباره ما
+        </a>
+    </div>
+    
+
+</div>
+</body>
+</html>

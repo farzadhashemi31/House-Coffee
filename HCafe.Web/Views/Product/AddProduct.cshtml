@@ -1,0 +1,41 @@
+@using Hcafe.Service.Dtos.CategoryDtos
+@{
+    var categoryNames = ViewBag.Categories as List<CategoryDto>;
+}
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Add products</title>
+    <link rel="stylesheet" href="~/public/css/main/main.css">
+</head>
+<body class="bg-gray-400 p-6 font-sans">
+
+<div class="w-full mx-auto mt-24">
+
+    <div class="add_category">
+        <h2 class="text-xl font-bold mb-4">افزودن محصول جدید</h2>
+        <form  asp-action="AddProduct" method="post" enctype="multipart/form-data"  class="category_form">
+
+            <select class="border rounded w-full h-[38px]" name="CategoryId" id="CategoryId">
+                @foreach (var x in categoryNames)
+                {
+                    <option value="@x.Id">@x.Name</option>
+                }
+            </select>
+            <input type="text" name="PersianName" id="PersianName" placeholder=" نام محصول به فارسی" class="border p-2 rounded w-full" required />
+            <input type="text" name="EnglishName" id="EnglishName" placeholder="نام محصول به انگلیسی" class="border p-2 rounded w-full" required />
+            <input type="number" name="Price" id="Price" placeholder="قیمت" class="border p-2 rounded w-full" required />
+
+            <input type="file" name="ImageFile" id="ImageFile" accept="image/*" class="border p-2 rounded w-full" required />
+
+            <img id="preview"  alt="loading..." class="add_img" />
+
+            <button type="submit" class="addBtn">افزودن</button>
+        </form>
+    </div>
+</div>
+</body>
+<script src="~/public/js/showImg.js"></script>
+</html>

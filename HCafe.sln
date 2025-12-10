@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HCafe.Web", "HCafe.Web\HCafe.Web.csproj", "{352F107C-16AE-48A6-9DAE-0B5AD7789487}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HCafe.Data", "HCafe.Data\HCafe.Data.csproj", "{39772FFF-7295-49F1-8A04-C59E8B78CA7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hcafe.Service", "Hcafe.Service\Hcafe.Service.csproj", "{FC3DA1D6-21AD-4F71-B4BD-3B46F2FF67D8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{352F107C-16AE-48A6-9DAE-0B5AD7789487}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{352F107C-16AE-48A6-9DAE-0B5AD7789487}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{352F107C-16AE-48A6-9DAE-0B5AD7789487}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{352F107C-16AE-48A6-9DAE-0B5AD7789487}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39772FFF-7295-49F1-8A04-C59E8B78CA7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39772FFF-7295-49F1-8A04-C59E8B78CA7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39772FFF-7295-49F1-8A04-C59E8B78CA7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39772FFF-7295-49F1-8A04-C59E8B78CA7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC3DA1D6-21AD-4F71-B4BD-3B46F2FF67D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC3DA1D6-21AD-4F71-B4BD-3B46F2FF67D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC3DA1D6-21AD-4F71-B4BD-3B46F2FF67D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC3DA1D6-21AD-4F71-B4BD-3B46F2FF67D8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

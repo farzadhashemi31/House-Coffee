@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.AspNet.SignalR" Version="2.4.3" />
+        <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.0" />
+        <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="8.0.0" />
+        <PackageReference Include="Microsoft.AspNetCore.SignalR.Protocols.Json" Version="10.0.0" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.9">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="9.0.9" />
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.9">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Hcafe.Service\Hcafe.Service.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <_ContentIncludedByDefault Remove="wwwroot\css\site.css" />
+        <_ContentIncludedByDefault Remove="Views\Shared\Error.cshtml" />
+        <_ContentIncludedByDefault Remove="Views\Shared\_Layout.cshtml" />
+        <_ContentIncludedByDefault Remove="Views\Shared\_ValidationScriptsPartial.cshtml" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\0375f34b-cc86-41c1-ae20-ee1c872812f3.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\17ee9dfb-8a7b-4114-bd5e-6b6cff53a737.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\228e9c06-170f-414d-8885-d6626a6b5bd5.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\3a65e583-bf02-4172-8029-2b844d56e42a.jpeg" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\3b64248b-d3ab-42d9-b64f-cd1be98938d2.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\4dc00364-5fa8-4663-9a30-ec75aa1bc6a8.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\52dbb009-e240-49a1-8b6d-afd18d3205ef.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\7ff28adf-72d5-48a0-ae05-438db21980d5.jpeg" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\a9a250c7-6aac-44a6-a2e0-876228a9bffb.jpeg" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\af9f1755-3153-47d3-b1ba-6010ef564a57.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\b32e5d59-305c-4e0f-8e2d-9f9054c7fa44.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\b796243c-cd87-4b83-909f-5121db5d44fc.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\b84e6767-87d2-46e3-abc0-f2560753485a.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\c71ea47b-6d6a-4620-a116-14e94d79691e.png" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\cd3464dc-b89b-42bc-a4b5-4fe3990cef40.jpg" />
+        <_ContentIncludedByDefault Remove="wwwroot\productDetails\de73cf1c-a348-4643-b9c1-7d40a1c41cd1.jpeg" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <AdditionalFiles Include="Views\Product\AddProduct.cshtml" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="wwwroot\uploads\productimg\" />
+    </ItemGroup>
+
+</Project>

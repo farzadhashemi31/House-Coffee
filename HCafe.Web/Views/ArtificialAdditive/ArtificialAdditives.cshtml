@@ -1,0 +1,62 @@
+@model List<Hcafe.Service.Dtos.ArtificialAdditiveDto.ArtificialAdditiveDto>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artificial Additive</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+</head>
+<body class="bg-[#F5F5F5]">
+
+
+<div class="w-full h-[50px] flex justify-center items-center">
+    <h1 class="text-3xl font-bold"> افزودنی های شرکتی / تاپینگ</h1>
+</div>
+
+<main class="admin_main">
+    <table class="admin_table">
+        <thead class="bg-[#6A9C89]">
+        <tr>
+            <td class="category_title">نام افزودنی</td>
+            <td class="category_title">قیمت</td>
+            <td class="category_title">عملیات</td>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var x in Model)
+        {
+            <tr>
+                <td class="border-[1px] text-center py-4 font-medium">@x.Name</td>
+
+                <td class="border-[1px] text-center py-4 font-medium">@x.Price.ToString("N0") تومان</td>
+
+                <td class="border-[1px] w-[33.33%] text-center py-2">
+                    <form method="post"
+                          action="/ArtificialAdditive/DeleteArtificialAdditive"
+                          onsubmit="return confirm('مطمئنی می‌خوای حذف کنی؟')">
+
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="id" value="@x.Id"/>
+                        <input type="hidden" name="productId" value="@x.ProductId"/>
+
+                        <button type="submit" class="delete_btn">حذف</button>
+                    </form>
+
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</main>
+
+<form action="@Url.Action("AddArtificialAdditive", "ArtificialAdditive")"
+      method="get"
+      class="w-full flex items-center justify-center my-6">
+    
+    <button type="submit" class="add_btn">  افزودن</button>
+    <input type="hidden" name="id" value="@ViewBag.ProductId" />
+</form>
+
+</body>
+</html> 

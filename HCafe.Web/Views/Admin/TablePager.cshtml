@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داشبورد گارسون</title>
+    <link rel="stylesheet" href="/public/css/main/main.css">
+    <link rel="stylesheet" href="/public/css/tailwind/setting.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/9.0.6/signalr.min.js"></script>
+
+    <style>
+        .table { display: none !important; }
+        .table.active {
+            display: block !important;
+            animation: pulse 1.5s infinite;
+        }
+        @@keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+    </style>
+</head>
+<body class="bg-linear-to-tl from-[#001b0d] to-[#21513f] min-h-dvh">
+
+<main class="w-full h-auto flex justify-center items-center py-[50px] min-h-dvh">
+    <section class="w-full h-[90%] flex justify-center items-center flex-wrap gap-8 max-w-[900px]">
+
+        @{ int totalTables = 15; }  <!-- تعداد میزهای خودت رو اینجا بنویس -->
+        @for (int i = 1; i <= totalTables; i++)
+        {
+            <div class="table">
+                <div class="w-full h-[80px] flex justify-center items-center">
+                    <h2 class="text-black font-bold text-4xl">میز @i</h2>
+                </div>
+                <div class="w-full h-[100px] rounded-2xl bg-green-600 shadow-2xl"></div>
+            </div>
+        }
+
+    </section>
+</main>
+
+<audio id="bell" src="~/public/sound/alertTable.wav" preload="auto"></audio>
+
+<script>
+    const connection = new signalR.HubConnectionBuilder()
+        .withUrl("/notificationHub")
+        .build();
+
+    const tables = document.querySelectorAll('.table');
+
+    connection.on("ReceiveCall", (tableId) => {
+        console.log("میز:", tableId);
+        if (tableId > 0 && tableId <= tables.length) {
+            const table = tables[tableId - 1];
+            table.classList.add("active");
+            document.getElementById("bell").play();
+        }
+    });
+
+    document.addEventListener("click", (e) => {
+        const t = e.target.closest(".table.active");
+        if (t) t.classList.remove("active");
+    });
+
+    connection.start()
+        .then(() => console.log("ادمین وصل شد"))
+        .catch(err => console.error(err));
+</script>
+
+</body>
+</html>
