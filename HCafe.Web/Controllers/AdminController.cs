@@ -12,7 +12,7 @@ public class AdminController : Controller
     [HttpPost]
     public IActionResult Login(string username, string password)
     {
-        if (username == "hcadmin" && password == "poriafd2025")
+        if (username == "username" && password == "password")
         {
             HttpContext.Session.SetString("isAdmin", "true");
             return RedirectToAction("Btn");
