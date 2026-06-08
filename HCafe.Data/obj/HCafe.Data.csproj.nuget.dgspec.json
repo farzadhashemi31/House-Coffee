@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj": {}
+    "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj": {}
   },
   "projects": {
-    "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj": {
+    "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj",
+        "projectUniqueName": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj",
         "projectName": "HCafe.Data",
-        "projectPath": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj",
+        "projectPath": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj",
         "packagesPath": "/Users/farzad/.nuget/packages/",
-        "outputPath": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/obj/",
+        "outputPath": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/obj/",
         "projectStyle": "PackageReference",
         "UsingMicrosoftNETSdk": false,
         "configFilePaths": [

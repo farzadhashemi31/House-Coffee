@@ -16,6 +16,6 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = HCafe.Data
-build_property.ProjectDir = /Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/
+build_property.ProjectDir = /Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 

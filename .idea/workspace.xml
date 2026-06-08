@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="2d40788d-f560-4caa-b8a4-cff6df85c309" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.HCafe/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.HCafe/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/bin/Debug/net8.0/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/bin/Debug/net8.0/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/bin/Debug/net8.0/HCafe.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/bin/Debug/net8.0/HCafe.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/HCafe.Data.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/ref/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/ref/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/refint/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/Debug/net8.0/refint/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Data/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Data/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/Controllers/ProductDetailController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/Controllers/ProductDetailController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/HCafe.Web.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/HCafe.Web.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.staticwebassets.runtime.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/HCafe.Web.staticwebassets.runtime.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Hcafe.Service.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Hcafe.Service.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Hcafe.Service.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Hcafe.Service.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Humanizer.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Humanizer.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNet.SignalR.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNet.SignalR.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNet.SignalR.SystemWeb.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNet.SignalR.SystemWeb.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.Connections.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.Connections.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.Http.Connections.Client.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.Http.Connections.Client.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Client.Core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Client.Core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Client.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Client.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Common.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Common.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Build.Locator.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Build.Locator.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Data.Sqlite.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Data.Sqlite.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Sqlite.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Sqlite.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Features.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Features.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Options.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Options.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.Host.SystemWeb.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.Host.SystemWeb.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.Security.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.Security.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Microsoft.Owin.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Mono.TextTemplating.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Mono.TextTemplating.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Newtonsoft.Json.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Newtonsoft.Json.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Owin.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/Owin.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.batteries_v2.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.batteries_v2.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.core.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.core.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/SQLitePCLRaw.provider.e_sqlite3.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.CodeDom.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.CodeDom.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.AttributedModel.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.AttributedModel.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Convention.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Convention.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Hosting.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Hosting.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Runtime.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.Runtime.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.TypedParts.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Composition.TypedParts.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.IO.Pipelines.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.IO.Pipelines.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Text.Encodings.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Text.Encodings.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Text.Json.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/System.Text.Json.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/browser-wasm/nativeassets/net8.0/e_sqlite3.a" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/browser-wasm/nativeassets/net8.0/e_sqlite3.a" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-arm/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-arm/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-arm64/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-arm64/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-armel/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-armel/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-mips64/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-mips64/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-arm/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-arm/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-musl-x64/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-ppc64le/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-ppc64le/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-s390x/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-s390x/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-x64/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-x64/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-x86/native/libe_sqlite3.so" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/linux-x86/native/libe_sqlite3.so" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/osx-arm64/native/libe_sqlite3.dylib" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/osx-arm64/native/libe_sqlite3.dylib" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/osx-x64/native/libe_sqlite3.dylib" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/osx-x64/native/libe_sqlite3.dylib" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-arm/native/e_sqlite3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-arm/native/e_sqlite3.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-arm64/native/e_sqlite3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-arm64/native/e_sqlite3.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-x64/native/e_sqlite3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-x64/native/e_sqlite3.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-x86/native/e_sqlite3.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/runtimes/win-x86/native/e_sqlite3.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/HCafe.Web.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/apphost" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/apphost" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/ref/HCafe.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/ref/HCafe.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/refint/HCafe.Web.dll" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/refint/HCafe.Web.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.build.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.build.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.development.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.development.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.pack.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets.pack.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets/msbuild.HCafe.Web.Microsoft.AspNetCore.StaticWebAssets.props" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/Debug/net8.0/staticwebassets/msbuild.HCafe.Web.Microsoft.AspNetCore.StaticWebAssets.props" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/HCafe.Web/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/HCafe.Web/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/HCafe.Data.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/HCafe.Data.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/HCafe.Data.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/HCafe.Data.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/Hcafe.Service.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/Hcafe.Service.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/Hcafe.Service.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/bin/Debug/net8.0/Hcafe.Service.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.sourcelink.json" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/Hcafe.Service.sourcelink.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/ref/Hcafe.Service.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/ref/Hcafe.Service.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/refint/Hcafe.Service.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/Debug/net8.0/refint/Hcafe.Service.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Hcafe.Service/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/Hcafe.Service/obj/rider.project.restore.info" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3ERhRM29AnRJNKT9vtgYVAl0j2N" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2d40788d-f560-4caa-b8a4-cff6df85c309" name="Changes" comment="" />
+      <created>1780147280346</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780147280346</updated>
+      <workItem from="1780147282706" duration="6000" />
+      <workItem from="1780147326411" duration="17000" />
+      <workItem from="1780692590681" duration="11000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+</project>

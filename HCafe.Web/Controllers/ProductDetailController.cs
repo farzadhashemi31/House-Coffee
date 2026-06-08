@@ -89,7 +89,6 @@ public class ProductDetailController : Controller
         }
     }
     
-
     [HttpGet]
     public async Task<IActionResult> UpdateProductDetail(int id)
     {
@@ -101,13 +100,13 @@ public class ProductDetailController : Controller
         if (detail == null)
             return NotFound("زیرمحصول یافت نشد");
 
-
+        // این خط رو حتماً داشته باش
         detail.OldImagePath = detail.ImagePath;
 
         return View(detail);
     }
 
-    
+   
     [HttpPost]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> UpdateProductDetail(ProductDetailDto dto)
@@ -133,17 +132,23 @@ public class ProductDetailController : Controller
                     System.IO.File.Delete(Path.Combine(_env.WebRootPath, dto.OldImagePath.TrimStart('/')));
                 }
 
+                // آپلود عکس جدید
+                if (dto.ImageFile == null || dto.ImageFile.Length == 0)
+                    throw new Exception("فایل ارسال نشده");
 
-                var uploadFolder = Path.Combine(_env.WebRootPath, "uploads/productDetails");
-                Directory.CreateDirectory(uploadFolder); 
+                var uploadFolder = Path.Combine(_env.WebRootPath, "uploads", "productDetails");
+                Directory.CreateDirectory(uploadFolder);
 
-                var fileName = Guid.NewGuid() + Path.GetExtension(dto.ImageFile.FileName);
+                var extension = Path.GetExtension(dto.ImageFile.FileName);
+                var fileName = $"{Guid.NewGuid()}{extension}";
                 var filePath = Path.Combine(uploadFolder, fileName);
 
-                using var stream = new FileStream(filePath, FileMode.Create);
-                await dto.ImageFile.CopyToAsync(stream);
+                using (var stream = new FileStream(filePath, FileMode.Create))
+                {
+                    await dto.ImageFile.CopyToAsync(stream);
+                }
 
-                dto.ImagePath = "uploads/productDetails/" + fileName;
+                dto.ImagePath = "/uploads/productDetails/" + fileName;
             }
             else
             {
@@ -172,7 +177,8 @@ public class ProductDetailController : Controller
             return RedirectToAction("Login", "Admin");
 
         await _productDetailService.DeleteProductDetail(id);
-        
+
+        // اگه productId صفر بود، یه راه پیش‌فرض بده
         return RedirectToAction("ProductDetails", new { productId = productId > 0 ? productId : 1 });
     }
     

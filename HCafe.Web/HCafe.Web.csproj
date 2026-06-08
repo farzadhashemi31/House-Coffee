@@ -53,8 +53,4 @@
         <AdditionalFiles Include="Views\Product\AddProduct.cshtml" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="wwwroot\uploads\productimg\" />
-    </ItemGroup>
-
 </Project>

@@ -1,1323 +1,1323 @@
 {
   "Files": [
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/css/main/main.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/css/main/main.css",
       "PackagePath": "staticwebassets/public/css/main/main.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/css/tailwind/setting.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/css/tailwind/setting.css",
       "PackagePath": "staticwebassets/public/css/tailwind/setting.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/mahor/Mahoor[CNTR,wght].ttf",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/mahor/Mahoor[CNTR,wght].ttf",
       "PackagePath": "staticwebassets/public/font/mahor/Mahoor[CNTR,wght].ttf"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.eot",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.eot",
       "PackagePath": "staticwebassets/public/font/porsha/PorshaRichelaRegular.eot"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.ttf",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.ttf",
       "PackagePath": "staticwebassets/public/font/porsha/PorshaRichelaRegular.ttf"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.woff",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.woff",
       "PackagePath": "staticwebassets/public/font/porsha/PorshaRichelaRegular.woff"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.woff2",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/porsha/PorshaRichelaRegular.woff2",
       "PackagePath": "staticwebassets/public/font/porsha/PorshaRichelaRegular.woff2"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.eot",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.eot",
       "PackagePath": "staticwebassets/public/font/rounded/FontypeRounded-Bold.eot"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.ttf",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.ttf",
       "PackagePath": "staticwebassets/public/font/rounded/FontypeRounded-Bold.ttf"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.woff",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.woff",
       "PackagePath": "staticwebassets/public/font/rounded/FontypeRounded-Bold.woff"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.woff2",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/font/rounded/FontypeRounded-Bold.woff2",
       "PackagePath": "staticwebassets/public/font/rounded/FontypeRounded-Bold.woff2"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/about-svgrepo-com (1).svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/about-svgrepo-com (1).svg",
       "PackagePath": "staticwebassets/public/img/about-svgrepo-com (1).svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/addordericon/Click2.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/addordericon/Click2.svg",
       "PackagePath": "staticwebassets/public/img/addordericon/Click2.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/addordericon/add-to-basket-e-commerce-button-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/addordericon/add-to-basket-e-commerce-button-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/addordericon/add-to-basket-e-commerce-button-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/addordericon/click.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/addordericon/click.svg",
       "PackagePath": "staticwebassets/public/img/addordericon/click.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/backImg/backward-svgrepo-com (1).svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/backImg/backward-svgrepo-com (1).svg",
       "PackagePath": "staticwebassets/public/img/backImg/backward-svgrepo-com (1).svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/backImg/forward-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/backImg/forward-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/backImg/forward-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/backImg/product-service-campaign-item-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/backImg/product-service-campaign-item-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/backImg/product-service-campaign-item-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/coffee-svgrepo-com (2).svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/coffee-svgrepo-com (2).svg",
       "PackagePath": "staticwebassets/public/img/coffee-svgrepo-com (2).svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/Picsart_25-11-26_19-09-43-838.jpeg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/Picsart_25-11-26_19-09-43-838.jpeg",
       "PackagePath": "staticwebassets/public/img/index/Picsart_25-11-26_19-09-43-838.jpeg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/Picsart_25-11-26_19-10-51-958.jpeg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/Picsart_25-11-26_19-10-51-958.jpeg",
       "PackagePath": "staticwebassets/public/img/index/Picsart_25-11-26_19-10-51-958.jpeg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/coffee_cup_tea.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/coffee_cup_tea.png",
       "PackagePath": "staticwebassets/public/img/index/coffee_cup_tea.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_espresso_cup_1.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_espresso_cup_1.svg",
       "PackagePath": "staticwebassets/public/img/index/icons/icons8_espresso_cup_1.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_logout.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_logout.svg",
       "PackagePath": "staticwebassets/public/img/index/icons/icons8_logout.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_taco.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/icons/icons8_taco.svg",
       "PackagePath": "staticwebassets/public/img/index/icons/icons8_taco.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/index/logo.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/index/logo.svg",
       "PackagePath": "staticwebassets/public/img/index/logo.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/link/housecafe.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/link/housecafe.png",
       "PackagePath": "staticwebassets/public/img/link/housecafe.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/locationIcon/b7a571f55672aad225973c37575415d0.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/locationIcon/b7a571f55672aad225973c37575415d0.png",
       "PackagePath": "staticwebassets/public/img/locationIcon/b7a571f55672aad225973c37575415d0.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/login/f.jpg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/login/f.jpg",
       "PackagePath": "staticwebassets/public/img/login/f.jpg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/logo/Coffee House (1).png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/logo/Coffee House (1).png",
       "PackagePath": "staticwebassets/public/img/logo/Coffee House (1).png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/logo/Coffee House23.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/logo/Coffee House23.png",
       "PackagePath": "staticwebassets/public/img/logo/Coffee House23.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/logo/image.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/logo/image.png",
       "PackagePath": "staticwebassets/public/img/logo/image.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/modal/instagram-color-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/modal/instagram-color-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/modal/instagram-color-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/nachos-snack-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/nachos-snack-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/nachos-snack-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/order/close-circle-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/order/close-circle-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/order/close-circle-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/order/trash.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/order/trash.svg",
       "PackagePath": "staticwebassets/public/img/order/trash.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/pattern/pattern2.png",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/pattern/pattern2.png",
       "PackagePath": "staticwebassets/public/img/pattern/pattern2.png"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/productDetail/pattern.jpg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/productDetail/pattern.jpg",
       "PackagePath": "staticwebassets/public/img/productDetail/pattern.jpg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/productDetail/plus-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/productDetail/plus-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/productDetail/plus-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/productimg/pexels-natri-129207.jpg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/productimg/pexels-natri-129207.jpg",
       "PackagePath": "staticwebassets/public/img/productimg/pexels-natri-129207.jpg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/productimg/test.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/productimg/test.svg",
       "PackagePath": "staticwebassets/public/img/productimg/test.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/ring-the-bell-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/ring-the-bell-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/ring-the-bell-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/shopping-cart-svgrepo-com (2).svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/shopping-cart-svgrepo-com (2).svg",
       "PackagePath": "staticwebassets/public/img/shopping-cart-svgrepo-com (2).svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/img/waiterIcon/waiter-svgrepo-com.svg",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/img/waiterIcon/waiter-svgrepo-com.svg",
       "PackagePath": "staticwebassets/public/img/waiterIcon/waiter-svgrepo-com.svg"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/ScroolProducts.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/ScroolProducts.js",
       "PackagePath": "staticwebassets/public/js/ScroolProducts.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/aboutusmodal.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/aboutusmodal.js",
       "PackagePath": "staticwebassets/public/js/aboutusmodal.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/addProductDetail.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/addProductDetail.js",
       "PackagePath": "staticwebassets/public/js/addProductDetail.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/category.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/category.js",
       "PackagePath": "staticwebassets/public/js/category.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/location.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/location.js",
       "PackagePath": "staticwebassets/public/js/location.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/map.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/map.js",
       "PackagePath": "staticwebassets/public/js/map.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/modal.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/modal.js",
       "PackagePath": "staticwebassets/public/js/modal.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/orderCart.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/orderCart.js",
       "PackagePath": "staticwebassets/public/js/orderCart.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/orderPrice.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/orderPrice.js",
       "PackagePath": "staticwebassets/public/js/orderPrice.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/pagerClickAnimate.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/pagerClickAnimate.js",
       "PackagePath": "staticwebassets/public/js/pagerClickAnimate.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/pagermodal.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/pagermodal.js",
       "PackagePath": "staticwebassets/public/js/pagermodal.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/scroolimage.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/scroolimage.js",
       "PackagePath": "staticwebassets/public/js/scroolimage.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/showImg.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/showImg.js",
       "PackagePath": "staticwebassets/public/js/showImg.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/js/statusbar.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/js/statusbar.js",
       "PackagePath": "staticwebassets/public/js/statusbar.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/sound/alertTable.wav",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/sound/alertTable.wav",
       "PackagePath": "staticwebassets/public/sound/alertTable.wav"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/LICENSE",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/LICENSE",
       "PackagePath": "staticwebassets/public/swiper"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/README.md",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/README.md",
       "PackagePath": "staticwebassets/public/swiper/README.md"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.css",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/a11y.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/a11y.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.css",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/autoplay.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/autoplay.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/controller-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/controller-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.css",
       "PackagePath": "staticwebassets/public/swiper/modules/controller.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/controller.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/controller.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/controller.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/controller.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/controller.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cards.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cards.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-coverflow.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-coverflow.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-creative.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-creative.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-cube.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-cube.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-fade.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-fade.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/effect-flip.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/effect-flip.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.css",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/free-mode.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/free-mode.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/grid-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/grid-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.css",
       "PackagePath": "staticwebassets/public/swiper/modules/grid.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/grid.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/grid.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/grid.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/grid.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/grid.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.css",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/hash-navigation.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/hash-navigation.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/history-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/history-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.css",
       "PackagePath": "staticwebassets/public/swiper/modules/history.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/history.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/history.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/history.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/history.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/history.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/index.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/index.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/index.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/index.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.css",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/keyboard.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/keyboard.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.css",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/manipulation.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/manipulation.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.css",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/mousewheel.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/mousewheel.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.css",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/navigation.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/navigation.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.css",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/pagination.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/pagination.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.css",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/parallax.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/parallax.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.css",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/scrollbar.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/scrollbar.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.css",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/thumbs.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/thumbs.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.css",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/virtual.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/virtual.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom-element.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom-element.css",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom-element.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom-element.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom-element.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom-element.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.css",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.css",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/modules/zoom.mjs",
       "PackagePath": "staticwebassets/public/swiper/modules/zoom.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/package.json",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/package.json",
       "PackagePath": "staticwebassets/public/swiper/package.json"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/classes-to-selector.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/classes-to-selector.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/classes-to-selector.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/classes-to-selector.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/create-element-if-not-defined.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/create-element-if-not-defined.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-element-if-not-defined.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/create-element-if-not-defined.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/create-shadow.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/create-shadow.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/create-shadow.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/create-shadow.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-init.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-init.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-init.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-init.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-target.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-target.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-target.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-target.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-virtual-transition-end.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-virtual-transition-end.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/effect-virtual-transition-end.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/effect-virtual-transition-end.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/get-element-params.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/get-element-params.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/get-element-params.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/get-element-params.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/ssr-window.esm.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/ssr-window.esm.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/ssr-window.esm.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/ssr-window.esm.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/swiper-core.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/swiper-core.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/swiper-core.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/swiper-core.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/update-on-virtual-data.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/update-on-virtual-data.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-on-virtual-data.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/update-on-virtual-data.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/update-swiper.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/update-swiper.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/update-swiper.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/update-swiper.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/utils.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/shared/utils.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/shared/utils.mjs",
       "PackagePath": "staticwebassets/public/swiper/shared/utils.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.css",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.css",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.min.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.js.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.js.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.min.js.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-bundle.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-bundle.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.d.ts",
       "PackagePath": "staticwebassets/public/swiper/swiper-effect-utils.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-effect-utils.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-effect-utils.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-effect-utils.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-effect-utils.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.min.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.js.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.js.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.min.js.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element-bundle.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-element-bundle.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.d.ts",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.js",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.min.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.js.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.js.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.min.js.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-element.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-element.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-react.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-react.d.ts",
       "PackagePath": "staticwebassets/public/swiper/swiper-react.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-react.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-react.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-react.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-vue.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-vue.d.ts",
       "PackagePath": "staticwebassets/public/swiper/swiper-vue.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-vue.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper-vue.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper-vue.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.css",
       "PackagePath": "staticwebassets/public/swiper/swiper.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.d.ts",
       "PackagePath": "staticwebassets/public/swiper/swiper.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.js",
       "PackagePath": "staticwebassets/public/swiper/swiper.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.css",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.css",
       "PackagePath": "staticwebassets/public/swiper/swiper.min.css"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.js",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.js",
       "PackagePath": "staticwebassets/public/swiper/swiper.min.js"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.js.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.js.map",
       "PackagePath": "staticwebassets/public/swiper/swiper.min.js.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper.min.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.mjs.map",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.min.mjs.map",
       "PackagePath": "staticwebassets/public/swiper/swiper.min.mjs.map"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.mjs",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/swiper.mjs",
       "PackagePath": "staticwebassets/public/swiper/swiper.mjs"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/index.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/index.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/index.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/a11y.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/a11y.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/a11y.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/autoplay.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/autoplay.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/autoplay.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/controller.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/controller.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/controller.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-cards.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-cards.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-cards.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-coverflow.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-coverflow.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-coverflow.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-creative.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-creative.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-creative.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-cube.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-cube.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-cube.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-fade.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-fade.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-fade.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-flip.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/effect-flip.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/effect-flip.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/free-mode.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/free-mode.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/free-mode.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/grid.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/grid.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/grid.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/hash-navigation.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/hash-navigation.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/hash-navigation.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/history.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/history.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/history.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/index.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/index.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/index.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/keyboard.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/keyboard.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/keyboard.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/manipulation.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/manipulation.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/manipulation.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/mousewheel.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/mousewheel.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/mousewheel.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/navigation.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/navigation.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/navigation.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/pagination.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/pagination.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/pagination.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/parallax.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/parallax.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/parallax.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/public-api.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/public-api.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/public-api.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/scrollbar.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/scrollbar.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/scrollbar.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/thumbs.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/thumbs.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/thumbs.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/virtual.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/virtual.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/virtual.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/zoom.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/modules/zoom.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/modules/zoom.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/shared.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/shared.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/shared.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-class.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-class.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/swiper-class.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-events.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-events.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/swiper-events.d.ts"
     },
     {
-      "Id": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-options.d.ts",
+      "Id": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Web/wwwroot/public/swiper/types/swiper-options.d.ts",
       "PackagePath": "staticwebassets/public/swiper/types/swiper-options.d.ts"
     },
     {

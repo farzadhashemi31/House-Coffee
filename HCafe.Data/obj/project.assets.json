@@ -3437,11 +3437,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj",
+      "projectUniqueName": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj",
       "projectName": "HCafe.Data",
-      "projectPath": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/HCafe.Data.csproj",
+      "projectPath": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/HCafe.Data.csproj",
       "packagesPath": "/Users/farzad/.nuget/packages/",
-      "outputPath": "/Users/farzad/Desktop/hcProj/11/HCafe/HCafe.Data/obj/",
+      "outputPath": "/Users/farzad/Desktop/Projects/Hc_BackUp/HCafe/HCafe.Data/obj/",
       "projectStyle": "PackageReference",
       "UsingMicrosoftNETSdk": false,
       "configFilePaths": [
@@ -3514,13 +3514,5 @@
         "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json."
-    }
-  ]
+  }
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HCafe.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+318438b2452374e203a705ee1bb0127f78d7b860")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+238017bd1ea19e045538b5fa8b539b8e0a9fdbb5")]
 [assembly: System.Reflection.AssemblyProductAttribute("HCafe.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HCafe.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
